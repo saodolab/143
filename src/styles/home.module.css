@@ -4,19 +4,21 @@
     place-items: center;
     padding: 40px 16px 24px;
     min-height: 140px;
+    perspective: 600px; /* Tạo độ sâu 3D (số càng nhỏ góc nghiêng càng mạnh) */
 }
 
 .logo {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: clamp(100px, 15vw, 160px);
+    width: clamp(100px, 15vw, 160px); /* Giữ nguyên size bạn đang dùng */
     aspect-ratio: 1 / 1;
     line-height: 0;
     text-decoration: none;
     transform-origin: center;
-    animation: spin360 10s linear infinite;
-    /* Đổi thành rotateY(360deg) trong @keyframes nếu không muốn ảnh lộn ngược */
+    transform-style: preserve-3d;
+    backface-visibility: visible;
+    animation: spin360 8s linear infinite;
 }
 
 .logo img {
@@ -28,10 +30,10 @@
 
 @keyframes spin360 {
     from {
-        transform: rotate(0deg);
+        transform: rotateX(18deg) rotateY(0deg);
     }
     to {
-        transform: rotate(360deg);
+        transform: rotateX(18deg) rotateY(360deg);
     }
 }
 
