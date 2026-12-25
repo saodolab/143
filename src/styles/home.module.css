@@ -1,0 +1,157 @@
+/* ----- HEADER & LOGO XOAY 360° ----- */
+.siteHeader {
+    display: grid;
+    place-items: center;
+    padding: 40px 16px 24px;
+    min-height: 140px;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: clamp(100px, 15vw, 160px);
+    aspect-ratio: 1 / 1;
+    line-height: 0;
+    text-decoration: none;
+    transform-origin: center;
+    animation: spin360 10s linear infinite;
+    /* Đổi thành rotateY(360deg) trong @keyframes nếu không muốn ảnh lộn ngược */
+}
+
+.logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+@keyframes spin360 {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Tôn trọng cài đặt giảm chuyển động của thiết bị */
+@media (prefers-reduced-motion: reduce) {
+    .logo {
+        animation: none;
+    }
+}
+
+/* ----- MAIN: MOBILE 2 CỘT → DESKTOP 4 CỘT ----- */
+.mainContent {
+    flex: 1;
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 16px 20px 32px;
+}
+
+.productGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 12px;
+}
+
+@media (min-width: 768px) {
+    .mainContent {
+        padding: 24px 40px 48px;
+    }
+
+    .productGrid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 36px 20px;
+    }
+}
+
+.productCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.cardImage {
+    width: 85%; /* Giữ mức bạn đang ưng */
+    aspect-ratio: 4 / 5;
+    background-color: transparent; /* Bỏ khung nền quanh ảnh */
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.cardImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 1; /* Giữ nguyên màu trắng thật của nón */
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.productCard:hover .cardImage img {
+    transform: scale(1.03);
+}
+
+.cardName {
+    font-family: var(--font-body);
+    font-size: clamp(0.75rem, 1.2vw, 0.875rem);
+    font-weight: 400;
+    line-height: 1.35;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--color-mauve);
+}
+
+.cardPrice {
+    margin-top: 4px;
+    font-family: var(--font-body);
+    font-size: clamp(0.75rem, 1.2vw, 0.875rem);
+    font-weight: 500;
+    color: var(--color-mauve);
+}
+
+/* ----- FOOTER ----- */
+.siteFooter {
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 68px; /* Chừa chỗ để chữ bản quyền không đụng icon IG */
+    font-family: var(--font-display);
+    font-size: clamp(1.25rem, 2vw, 1.65rem);
+    color: var(--color-text);
+    text-align: center;
+}
+
+/* ----- NÚT INSTAGRAM STICKY ----- */
+.igSticky {
+    position: sticky;
+    bottom: 16px;
+    align-self: flex-end;
+    z-index: 50;
+
+    width: 40px;
+    height: 40px;
+    margin-top: -56px;   /* Kéo khớp ngang hàng với footer (72px = 16 + 40 + 16) */
+    margin-right: 16px;
+    margin-bottom: 16px;
+
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    color: var(--color-sage);
+    background-color: rgba(94, 75, 86, 0.35);
+    backdrop-filter: blur(4px);
+    text-decoration: none;
+    transition: color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.igSticky:hover {
+    color: var(--color-apricot);
+    background-color: rgba(94, 75, 86, 0.65);
+    transform: scale(1.06);
+}
