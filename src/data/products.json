@@ -47,5 +47,54 @@
     "name": "SP-08",
     "price": 550000,
     "image": "/images/sp-1.svg"
+  },
+  {
+    "id": "sp-01",
+    "name": "SP-01",
+    "price": 650000,
+    "image": "/images/sp-1.svg",
+    "alt": "Giày Converse Pro Leather vintage"
+  },
+  {
+    "id": "sp-02",
+    "name": "SP-02",
+    "price": 420000,
+    "image": "/images/sp-1.svg"
+  },
+  {
+    "id": "sp-03",
+    "name": "SP-03",
+    "price": 380000,
+    "image": "/images/sp-1.svg"
+  },
+  {
+    "id": "sp-04",
+    "name": "SP-04",
+    "price": 510000,
+    "image": "/images/sp-1.svg"
+  },
+  {
+    "id": "sp-05",
+    "name": "SP-05",
+    "price": 290000,
+    "image": "/images/sp-1.svg"
+  },
+  {
+    "id": "sp-06",
+    "name": "SP-06",
+    "price": 350000,
+    "image": "/images/sp-1.svg"
+  },
+  {
+    "id": "sp-07",
+    "name": "SP-07",
+    "price": 480000,
+    "image": "/images/sp-1.svg"
+  },
+  {
+    "id": "sp-08",
+    "name": "SP-08",
+    "price": 550000,
+    "image": "/images/sp-1.svg"
   }
 ]

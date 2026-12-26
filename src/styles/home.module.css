@@ -78,11 +78,11 @@
 }
 
 .cardImage {
-    width: 85%; /* Giữ mức bạn đang ưng */
-    aspect-ratio: 4 / 5;
-    background-color: transparent; /* Bỏ khung nền quanh ảnh */
+    width: 100%; /* Giữ mức bạn đang ưng */
+    aspect-ratio: 3 / 2;
     overflow: hidden;
-    margin-bottom: 10px;
+    border-radius: 20px;
+    /*background-color: var(--color-mauve);*/
 }
 
 .cardImage img {
@@ -95,25 +95,26 @@
 }
 
 .productCard:hover .cardImage img {
-    transform: scale(1.03);
+    transform: scale(1.2);
 }
 
 .cardName {
+    margin-top: 10px;
     font-family: var(--font-body);
-    font-size: clamp(0.75rem, 1.2vw, 0.875rem);
+    font-size: clamp(0.95rem, 1.5vw, 1.15rem);
     font-weight: 400;
     line-height: 1.35;
     letter-spacing: 0.04em;
     text-transform: uppercase;
-    color: var(--color-mauve);
+    color: var(--color-text);
 }
 
 .cardPrice {
     margin-top: 4px;
     font-family: var(--font-body);
-    font-size: clamp(0.75rem, 1.2vw, 0.875rem);
+    font-size: clamp(0.9rem, 1.4vw, 1.1rem);
     font-weight: 500;
-    color: var(--color-mauve);
+    color: var(--color-text);
 }
 
 /* ----- FOOTER ----- */
@@ -123,8 +124,8 @@
     align-items: center;
     justify-content: center;
     padding: 0 68px; /* Chừa chỗ để chữ bản quyền không đụng icon IG */
-    font-family: var(--font-display);
-    font-size: clamp(1.25rem, 2vw, 1.65rem);
+    font-family: var(--font-body);
+    font-size: clamp(0.85rem, 1.2vw, 1rem);
     color: var(--color-text);
     text-align: center;
 }
@@ -138,7 +139,7 @@
 
     width: 40px;
     height: 40px;
-    margin-top: -56px;   /* Kéo khớp ngang hàng với footer (72px = 16 + 40 + 16) */
+    margin-top: -56px;
     margin-right: 16px;
     margin-bottom: 16px;
 
